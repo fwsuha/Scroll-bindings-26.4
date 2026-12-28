@@ -3,8 +3,6 @@ package com.orangopontotango.scrollbindings
 import net.fabricmc.api.ClientModInitializer
 import com.mojang.blaze3d.platform.InputConstants
 import net.minecraft.client.KeyMapping
-import net.minecraft.client.gui.components.debug.DebugScreenEntries
-import net.minecraft.resources.Identifier
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
 
 object ScrollBindingsClient : ClientModInitializer {
@@ -53,11 +51,6 @@ object ScrollBindingsClient : ClientModInitializer {
 
     override fun onInitializeClient() {
         scrollWheelMode = ScrollWheelConfig.load()
-
-        DebugScreenEntries.register(
-            Identifier.parse("scroll_bindings:cps"),
-            DebugEntryCps()
-        )
 
         ClientTickEvents.END_CLIENT_TICK.register { client ->
             if (scrollUpPressed) {
