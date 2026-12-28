@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.orangopontotango.scrollbindings.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"KeybindsScreenMixin",
+		"MouseScrollMixin",
+		"MouseOptionsScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
