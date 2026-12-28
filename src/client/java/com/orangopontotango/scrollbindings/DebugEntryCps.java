@@ -3,8 +3,6 @@ package com.orangopontotango.scrollbindings;
 import java.util.LinkedList;
 
 public class DebugEntryCps {
-    private static final long WINDOW_MS = 1000;
-
     private static final LinkedList<Long> leftClicks = new LinkedList<>();
     private static final LinkedList<Long> rightClicks = new LinkedList<>();
     private static final LinkedList<Long> scrollUps = new LinkedList<>();
